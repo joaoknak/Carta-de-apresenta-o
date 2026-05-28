@@ -1,0 +1,163 @@
+```css id="a7v3xp"
+/* styles.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter', sans-serif;
+  background:#000000;
+  color:#e6edf3;
+  min-height:100vh;
+  padding:40px 20px;
+
+  /* AZUL NAS LATERAIS */
+  background-image:
+    linear-gradient(to right,
+      rgba(0, 119, 255, 0.25) 0%,
+      rgba(0, 0, 0, 0) 18%,
+      rgba(0, 0, 0, 0) 82%,
+      rgba(0, 119, 255, 0.25) 100%);
+}
+
+/* CENTRALIZAÇÃO */
+
+.page{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* CARD PRINCIPAL */
+
+.letter{
+  width:100%;
+  max-width:900px;
+  background:#0b0f19;
+  border:1px solid #1b2f52;
+  border-radius:22px;
+  padding:45px;
+
+  box-shadow:
+    0 0 25px rgba(0, 110, 255, 0.20),
+    0 0 60px rgba(0, 81, 255, 0.10);
+}
+
+/* CABEÇALHO */
+
+.letter-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding-bottom:25px;
+  margin-bottom:35px;
+  border-bottom:1px solid #1c3357;
+}
+
+.label{
+  color:#3ea6ff;
+  font-size:13px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+h1{
+  color:white;
+  font-size:38px;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  color:#9ab4d6;
+  font-size:18px;
+}
+
+/* QUADROS */
+
+.summary{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+  gap:18px;
+  margin-bottom:35px;
+}
+
+.summary div{
+  background:#101827;
+  border:1px solid #21406d;
+  border-radius:16px;
+  padding:20px;
+  transition:0.3s;
+}
+
+.summary div:hover{
+  transform:translateY(-4px);
+
+  box-shadow:
+    0 0 18px rgba(62,166,255,0.30);
+
+  border-color:#3ea6ff;
+}
+
+.summary span{
+  display:block;
+  color:#3ea6ff;
+  font-size:12px;
+  text-transform:uppercase;
+  margin-bottom:8px;
+  letter-spacing:1px;
+}
+
+.summary strong{
+  color:white;
+  font-size:15px;
+}
+
+/* TEXTO */
+
+.date{
+  color:#7f91ad;
+  margin-bottom:25px;
+}
+
+p{
+  color:#d6e2f0;
+  font-size:16px;
+  line-height:1.9;
+  margin-bottom:22px;
+}
+
+strong{
+  color:#4db8ff;
+}
+
+/* ASSINATURA */
+
+.signature{
+  margin-top:40px;
+  font-size:18px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:700px){
+
+  .letter{
+    padding:28px;
+  }
+
+  .letter-header{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:18px;
+  }
+
+  h1{
+    font-size:30px;
+  }
+
+}
